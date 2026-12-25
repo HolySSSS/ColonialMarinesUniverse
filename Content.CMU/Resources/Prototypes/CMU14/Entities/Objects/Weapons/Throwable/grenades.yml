@@ -15,7 +15,7 @@
           RMCSkillPolice: 2
   - type: RequiresSkill
     skills:
-      RMCSkillPolice: 2
+      RMCSkillPolice: 3
   - type: DeleteOnTrigger
   - type: SpawnOnTrigger
     proto: GrenadeFlashEffect

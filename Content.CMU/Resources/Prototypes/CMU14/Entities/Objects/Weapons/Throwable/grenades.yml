@@ -8,6 +8,9 @@
   - type: Sprite
     sprite: CMU14/Objects/Weapons/Grenades/flashbangred.rsi
   - type: RMCStunOnTrigger
+    flash: 24
+    flashAdditionalStunTime: 0
+    paralyze: 8
     filters:
     - paralyze: 2.5
       whitelist:
